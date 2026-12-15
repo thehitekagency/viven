@@ -22,4 +22,4 @@ Viven supplies fresh air ventilation systems with energy recovery (ERV) for home
 - Live at viven.vn
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com) — a Houston-based software development company.
+Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.
